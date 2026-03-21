@@ -1,15 +1,11 @@
 ---
 name: agentic-project-planner
 description: >
-  Orchestrates end-to-end feature planning using parallel research agents, structured brainstorming,
-  spec writing with automated review, and implementation plans with agent team assignments.
-  Use when the user says "plan this feature", "let's design this", "I need a plan for",
-  "brainstorm this with me", "create a spec", "plan implementation", "architect this",
-  "think this through", or wants to go from idea to implementation-ready plan.
-  Also use when planning requires research across multiple sources, competitive analysis,
-  or coordinating multiple specialized agents. Even if the user just describes a feature
-  idea without explicitly asking for planning — if it's complex enough to need design
-  before code, use this skill.
+  Orchestrates feature planning with parallel research agents, brainstorming, spec review,
+  and implementation plans with agent team assignments, skill/MCP mapping, and Ralph Loop.
+  Use when: "plan this feature", "let's design this", "I need a plan for", "brainstorm
+  this with me", "create a spec", "architect this", "think this through". Also triggers
+  when a feature idea is complex enough to need design before code.
 metadata:
   author: Tomer Ezri
   version: 1.0.0
@@ -116,6 +112,12 @@ Always launch one `Explore` subagent (subagent_type: "Explore") to understand:
 
 This agent's findings directly shape the spec and plan — without it, you're designing blind.
 
+In Claude.ai or environments without the Agent tool, perform codebase exploration directly using Grep, Glob, and Read.
+
+### If Research Returns Nothing
+
+Empty research is still signal — it means the space is novel or poorly documented. Note this in the brainstorming phase and adjust: lean more heavily on the user's domain knowledge and make assumptions explicit in the spec.
+
 ## Phase 2: Interactive Brainstorming
 
 While research agents work in the background, start the brainstorming conversation with the user. This phase is interactive — one question at a time.
@@ -208,6 +210,8 @@ For every task in the plan, assign an agent role based on the work:
 | Testing/verification | QA Engineer | opus | `systematic-debugging`, `verification-before-completion` | `supabase`, `chrome-devtools` |
 
 These are defaults — adapt based on what the user's project actually uses. If they don't have `supabase` MCP but use Prisma, adjust. If they don't have `chrome-devtools` but have Playwright, adjust.
+
+**Model note:** Model suggestions (sonnet/opus) reflect complexity tiers — mechanical tasks vs judgment-heavy tasks. Use the best model available to you; these are optimization hints, not hard requirements. On Claude.ai where you can't select per-agent models, ignore the model column.
 
 ### Skill/MCP Assignment Rationale
 
