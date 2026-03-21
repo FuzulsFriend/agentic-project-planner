@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="accent3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="accent4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.05" stroke="#fff" stroke-width="0.5">
+    <line x1="0" y1="0" x2="0" y2="630" /><line x1="60" y1="0" x2="60" y2="630" />
+    <line x1="120" y1="0" x2="120" y2="630" /><line x1="180" y1="0" x2="180" y2="630" />
+    <line x1="240" y1="0" x2="240" y2="630" /><line x1="300" y1="0" x2="300" y2="630" />
+    <line x1="360" y1="0" x2="360" y2="630" /><line x1="420" y1="0" x2="420" y2="630" />
+    <line x1="480" y1="0" x2="480" y2="630" /><line x1="540" y1="0" x2="540" y2="630" />
+    <line x1="600" y1="0" x2="600" y2="630" /><line x1="660" y1="0" x2="660" y2="630" />
+    <line x1="720" y1="0" x2="720" y2="630" /><line x1="780" y1="0" x2="780" y2="630" />
+    <line x1="840" y1="0" x2="840" y2="630" /><line x1="900" y1="0" x2="900" y2="630" />
+    <line x1="960" y1="0" x2="960" y2="630" /><line x1="1020" y1="0" x2="1020" y2="630" />
+    <line x1="1080" y1="0" x2="1080" y2="630" /><line x1="1140" y1="0" x2="1140" y2="630" />
+    <line x1="0" y1="60" x2="1200" y2="60" /><line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="180" x2="1200" y2="180" /><line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="0" y1="300" x2="1200" y2="300" /><line x1="0" y1="360" x2="1200" y2="360" />
+    <line x1="0" y1="420" x2="1200" y2="420" /><line x1="0" y1="480" x2="1200" y2="480" />
+    <line x1="0" y1="540" x2="1200" y2="540" />
+  </g>
+
+  <!-- Title -->
+  <text x="600" y="72" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="36" fill="#fff">Agentic Project Planner</text>
+  <text x="600" y="105" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="400" font-size="16" fill="#a1a1aa">A Claude Code Skill for Feature Planning with Agent Teams</text>
+
+  <!-- Phase 1: Research -->
+  <rect x="40" y="150" width="250" height="200" rx="12" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.5" opacity="0.9"/>
+  <rect x="40" y="150" width="250" height="40" rx="12" fill="url(#accent1)"/>
+  <text x="165" y="176" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="15" fill="#fff">RESEARCH</text>
+  <text x="60" y="215" font-family="ui-monospace, monospace" font-size="12" fill="#c4b5fd">Codebase Explorer</text>
+  <text x="60" y="237" font-family="ui-monospace, monospace" font-size="12" fill="#c4b5fd">API Researcher</text>
+  <text x="60" y="259" font-family="ui-monospace, monospace" font-size="12" fill="#c4b5fd">Competitive Analyst</text>
+  <text x="60" y="281" font-family="ui-monospace, monospace" font-size="12" fill="#c4b5fd">Security Researcher</text>
+  <text x="60" y="303" font-family="ui-monospace, monospace" font-size="12" fill="#c4b5fd">Domain Expert</text>
+  <!-- Parallel indicator -->
+  <rect x="205" y="208" width="70" height="20" rx="4" fill="#6366f1" opacity="0.3"/>
+  <text x="240" y="222" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#a5b4fc">parallel</text>
+  <rect x="205" y="230" width="70" height="20" rx="4" fill="#6366f1" opacity="0.3"/>
+  <text x="240" y="244" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#a5b4fc">parallel</text>
+  <rect x="205" y="252" width="70" height="20" rx="4" fill="#6366f1" opacity="0.3"/>
+  <text x="240" y="266" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#a5b4fc">parallel</text>
+
+  <!-- Arrow 1→2 -->
+  <line x1="290" y1="250" x2="330" y2="250" stroke="#6366f1" stroke-width="2" filter="url(#glow)"/>
+  <polygon points="330,244 342,250 330,256" fill="#6366f1"/>
+
+  <!-- Phase 2: Brainstorm -->
+  <rect x="345" y="150" width="250" height="200" rx="12" fill="#451a03" stroke="#f59e0b" stroke-width="1.5" opacity="0.9"/>
+  <rect x="345" y="150" width="250" height="40" rx="12" fill="url(#accent2)"/>
+  <text x="470" y="176" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="15" fill="#fff">BRAINSTORM</text>
+  <text x="365" y="215" font-family="ui-monospace, monospace" font-size="12" fill="#fcd34d">Q1: What does it do?</text>
+  <text x="365" y="237" font-family="ui-monospace, monospace" font-size="12" fill="#fcd34d">Q2: Who uses it?</text>
+  <text x="365" y="259" font-family="ui-monospace, monospace" font-size="12" fill="#fcd34d">Q3: Edge cases?</text>
+  <text x="365" y="281" font-family="ui-monospace, monospace" font-size="12" fill="#fcd34d">Propose 2-3 approaches</text>
+  <text x="365" y="303" font-family="ui-monospace, monospace" font-size="12" fill="#fcd34d">Get user approval</text>
+  <!-- Interactive indicator -->
+  <rect x="510" y="208" width="70" height="20" rx="4" fill="#f59e0b" opacity="0.3"/>
+  <text x="545" y="222" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#fde68a">1-at-a-time</text>
+
+  <!-- Arrow 2→3 -->
+  <line x1="595" y1="250" x2="635" y2="250" stroke="#f59e0b" stroke-width="2" filter="url(#glow)"/>
+  <polygon points="635,244 647,250 635,256" fill="#f59e0b"/>
+
+  <!-- Phase 3: Spec -->
+  <rect x="650" y="150" width="250" height="200" rx="12" fill="#022c22" stroke="#10b981" stroke-width="1.5" opacity="0.9"/>
+  <rect x="650" y="150" width="250" height="40" rx="12" fill="url(#accent3)"/>
+  <text x="775" y="176" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="15" fill="#fff">SPEC</text>
+  <text x="670" y="215" font-family="ui-monospace, monospace" font-size="12" fill="#6ee7b7">User journeys</text>
+  <text x="670" y="237" font-family="ui-monospace, monospace" font-size="12" fill="#6ee7b7">Database schema</text>
+  <text x="670" y="259" font-family="ui-monospace, monospace" font-size="12" fill="#6ee7b7">API design</text>
+  <text x="670" y="281" font-family="ui-monospace, monospace" font-size="12" fill="#6ee7b7">Security model</text>
+  <text x="670" y="303" font-family="ui-monospace, monospace" font-size="12" fill="#6ee7b7">Auto-reviewed</text>
+  <!-- Review indicator -->
+  <rect x="815" y="294" width="70" height="20" rx="4" fill="#10b981" opacity="0.3"/>
+  <text x="850" y="308" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#a7f3d0">reviewed</text>
+
+  <!-- Arrow 3→4 -->
+  <line x1="900" y1="250" x2="940" y2="250" stroke="#10b981" stroke-width="2" filter="url(#glow)"/>
+  <polygon points="940,244 952,250 940,256" fill="#10b981"/>
+
+  <!-- Phase 4: Plan -->
+  <rect x="955" y="150" width="210" height="200" rx="12" fill="#172554" stroke="#3b82f6" stroke-width="1.5" opacity="0.9"/>
+  <rect x="955" y="150" width="210" height="40" rx="12" fill="url(#accent4)"/>
+  <text x="1060" y="176" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="15" fill="#fff">PLAN</text>
+  <text x="975" y="215" font-family="ui-monospace, monospace" font-size="12" fill="#93c5fd">Agent teams</text>
+  <text x="975" y="237" font-family="ui-monospace, monospace" font-size="12" fill="#93c5fd">Skill assignments</text>
+  <text x="975" y="259" font-family="ui-monospace, monospace" font-size="12" fill="#93c5fd">MCP assignments</text>
+  <text x="975" y="281" font-family="ui-monospace, monospace" font-size="12" fill="#93c5fd">Ralph Loop</text>
+  <text x="975" y="303" font-family="ui-monospace, monospace" font-size="12" fill="#93c5fd">Parallel phases</text>
+
+  <!-- Bottom: Agent Team Icons -->
+  <text x="600" y="410" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="14" fill="#71717a">AGENT TEAM ROSTER</text>
+
+  <!-- Agent cards -->
+  <g>
+    <rect x="55" y="435" width="130" height="55" rx="8" fill="#1e1b4b" stroke="#6366f1" stroke-width="1"/>
+    <text x="120" y="457" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#c4b5fd">DB Architect</text>
+    <text x="120" y="477" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#6366f1">security-review</text>
+  </g>
+  <g>
+    <rect x="200" y="435" width="130" height="55" rx="8" fill="#1e1b4b" stroke="#6366f1" stroke-width="1"/>
+    <text x="265" y="457" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#c4b5fd">Backend Arch</text>
+    <text x="265" y="477" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#6366f1">TDD + context7</text>
+  </g>
+  <g>
+    <rect x="345" y="435" width="130" height="55" rx="8" fill="#451a03" stroke="#f59e0b" stroke-width="1"/>
+    <text x="410" y="457" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#fcd34d">AI Engineer</text>
+    <text x="410" y="477" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#f59e0b">ai-sdk + OpenAI</text>
+  </g>
+  <g>
+    <rect x="490" y="435" width="130" height="55" rx="8" fill="#022c22" stroke="#10b981" stroke-width="1"/>
+    <text x="555" y="457" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6ee7b7">Security Eng</text>
+    <text x="555" y="477" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#10b981">security-review</text>
+  </g>
+  <g>
+    <rect x="635" y="435" width="130" height="55" rx="8" fill="#172554" stroke="#3b82f6" stroke-width="1"/>
+    <text x="700" y="457" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#93c5fd">Frontend Eng</text>
+    <text x="700" y="477" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#3b82f6">shadcn + devtools</text>
+  </g>
+  <g>
+    <rect x="780" y="435" width="130" height="55" rx="8" fill="#1c1917" stroke="#a1a1aa" stroke-width="1"/>
+    <text x="845" y="457" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#d4d4d8">Search Spec</text>
+    <text x="845" y="477" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#a1a1aa">TDD + supabase</text>
+  </g>
+  <g>
+    <rect x="925" y="435" width="130" height="55" rx="8" fill="#1c1917" stroke="#a1a1aa" stroke-width="1"/>
+    <text x="990" y="457" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#d4d4d8">QA Engineer</text>
+    <text x="990" y="477" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#a1a1aa">debugging + verify</text>
+  </g>
+
+  <!-- Ralph Loop bar -->
+  <rect x="55" y="520" width="1100" height="35" rx="8" fill="#0c0a09" stroke="#f97316" stroke-width="1" stroke-dasharray="6,3"/>
+  <text x="110" y="542" font-family="ui-monospace, monospace" font-size="12" fill="#f97316">RALPH LOOP</text>
+  <text x="270" y="542" font-family="ui-monospace, monospace" font-size="11" fill="#a1a1aa">tsc --noEmit @ 5m</text>
+  <text x="510" y="542" font-family="ui-monospace, monospace" font-size="11" fill="#a1a1aa">next build @ 10m</text>
+  <text x="740" y="542" font-family="ui-monospace, monospace" font-size="11" fill="#a1a1aa">npm test @ 3m</text>
+  <text x="940" y="542" font-family="ui-monospace, monospace" font-size="11" fill="#a1a1aa">continuous verification</text>
+
+  <!-- Footer -->
+  <text x="600" y="595" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="400" font-size="13" fill="#52525b">Idea  ->  Research  ->  Brainstorm  ->  Spec  ->  Agent Team Plan  ->  Ship</text>
+</svg>
