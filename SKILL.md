@@ -328,3 +328,14 @@ For large features (> 20 tasks):
 | Over-engineering Ralph Loop | Checking too much too often wastes resources | Match check to phase: types for backend, build for frontend |
 | Assigning MCPs the agent doesn't need | Confusing prompts, wasted context | Only assign MCPs the agent will actually use |
 | Not explaining skill/MCP assignments | User doesn't know what to install or why | Always include rationale |
+
+## Improving this skill
+
+This skill gets better from real work through a lessons log, `references/LESSONS.md` (next to this file; create it from the template below if it is missing). A lesson is a plan that missed something in execution (a dependency, a risk, a wrong agent or tool assignment, a phase order that did not hold), or a planning step that wasted time.
+
+- **Log it the same turn.** Add ONE line under `## Pending`: `- <YYYY-MM-DD HH:MM> [<first 8 chars of the session id>] <what happened> -> <the rule change>`. Quote the user's words when they gave them. Generalize; no rule for one incident only.
+- **Fold at 3.** When Pending reaches 3 lines (from any session), the next thing you do is fold them into this skill: edit the text (and scripts, with their tests), add a dated line to `references/CHANGELOG.md`, and move the 3 lines under `## Folded` with the date. Then carry on.
+- **Fold before a compaction or a handover, even with 1 or 2 lines.** Before the context is compacted or work passes to a successor session, fold every Pending line this session logged.
+- A change the user asks for directly is made at once, not queued.
+
+Template for `references/LESSONS.md`: a header line, `## Pending`, `## Folded`.
